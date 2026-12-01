@@ -118,4 +118,149 @@ document.addEventListener('DOMContentLoaded', () => {
     el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
     revealObserver.observe(el);
   });
+
+  // 6. Portfolio Project Category Filtering
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  if (filterButtons.length && projectCards.length) {
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        projectCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const shouldShow = filter === 'all' || category === filter;
+          card.classList.toggle('is-hidden', !shouldShow);
+
+          if (shouldShow) {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }
+        });
+      });
+    });
+  }
+
+  // 7. Fiverr Client Reviews Carousel
+  const reviewsCarousel = document.getElementById('reviewsCarousel');
+  const reviewsTrack = document.getElementById('reviewsTrack');
+  const reviewPrev = document.getElementById('reviewPrev');
+  const reviewNext = document.getElementById('reviewNext');
+  const reviewDotsContainer = document.getElementById('reviewDots');
+
+  if (reviewsCarousel && reviewsTrack && reviewPrev && reviewNext && reviewDotsContainer) {
+    const reviewCards = Array.from(reviewsTrack.querySelectorAll('.review-card'));
+    let currentIndex = 0;
+    let autoPlayTimer = null;
+
+    const getVisibleCount = () => {
+      if (window.innerWidth <= 640) return 1;
+      if (window.innerWidth <= 992) return 2;
+      return 3;
+    };
+
+    const getMaxIndex = () => Math.max(0, reviewCards.length - getVisibleCount());
+
+    const renderDots = () => {
+      const maxIndex = getMaxIndex();
+      reviewDotsContainer.innerHTML = '';
+      for (let i = 0; i <= maxIndex; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = `carousel-dot${i === currentIndex ? ' active' : ''}`;
+        dot.setAttribute('aria-label', `Show review slide ${i + 1}`);
+        dot.addEventListener('click', () => {
+          goToSlide(i);
+          restartAutoPlay();
+        });
+        reviewDotsContainer.appendChild(dot);
+      }
+    };
+
+    const updateCarousel = () => {
+      const maxIndex = getMaxIndex();
+      if (currentIndex > maxIndex) currentIndex = maxIndex;
+      if (currentIndex < 0) currentIndex = 0;
+
+      const cardWidth = reviewCards[0].getBoundingClientRect().width;
+      const trackGap = parseFloat(window.getComputedStyle(reviewsTrack).gap) || 24;
+      const offset = currentIndex * (cardWidth + trackGap);
+      reviewsTrack.style.transform = `translateX(-${offset}px)`;
+
+      const dots = reviewDotsContainer.querySelectorAll('.carousel-dot');
+      dots.forEach((dot, idx) => dot.classList.toggle('active', idx === currentIndex));
+    };
+
+    const goToSlide = (index) => {
+      const maxIndex = getMaxIndex();
+      if (index > maxIndex) {
+        currentIndex = 0;
+      } else if (index < 0) {
+        currentIndex = maxIndex;
+      } else {
+        currentIndex = index;
+      }
+      updateCarousel();
+    };
+
+    const startAutoPlay = () => {
+      stopAutoPlay();
+      autoPlayTimer = setInterval(() => {
+        goToSlide(currentIndex + 1);
+      }, 5500);
+    };
+
+    const stopAutoPlay = () => {
+      if (autoPlayTimer) {
+        clearInterval(autoPlayTimer);
+        autoPlayTimer = null;
+      }
+    };
+
+    const restartAutoPlay = () => {
+      stopAutoPlay();
+      startAutoPlay();
+    };
+
+    reviewPrev.addEventListener('click', () => {
+      goToSlide(currentIndex - 1);
+      restartAutoPlay();
+    });
+
+    reviewNext.addEventListener('click', () => {
+      goToSlide(currentIndex + 1);
+      restartAutoPlay();
+    });
+
+    reviewsCarousel.addEventListener('mouseenter', stopAutoPlay);
+    reviewsCarousel.addEventListener('mouseleave', startAutoPlay);
+
+    // Touch swipe support
+    let touchStartX = 0;
+    reviewsTrack.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      stopAutoPlay();
+    }, { passive: true });
+
+    reviewsTrack.addEventListener('touchend', (e) => {
+      const deltaX = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(deltaX) > 40) {
+        goToSlide(deltaX < 0 ? currentIndex + 1 : currentIndex - 1);
+      }
+      startAutoPlay();
+    }, { passive: true });
+
+    window.addEventListener('resize', () => {
+      renderDots();
+      updateCarousel();
+    });
+
+    renderDots();
+    updateCarousel();
+    startAutoPlay();
+  }
 });

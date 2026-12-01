@@ -47,6 +47,7 @@
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
           <li><a href="#education" class="nav-link">Education</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
@@ -67,7 +68,7 @@
         <div class="hero-content">
           <div class="hero-badge">
             <span class="status-ping"></span>
-            Web Developer at Oscorb De
+            Web Developer at Codebeams
           </div>
           <h1 class="hero-title">
             Hi, I'm <span class="gradient-text">Tahir Farman</span><br>
@@ -375,24 +376,38 @@
       <div class="text-center">
         <span class="section-tag"><i class="fas fa-folder-open"></i> Portfolio</span>
         <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">Demonstrating practical application of Laravel, Vue, and modern full stack
-          engineering.</p>
+        <p class="section-subtitle">Web platforms, Android utilities, and mobile games built with Laravel, Vue, and
+          modern cross-platform engineering — including apps published under <strong>Tavora Technology</strong>.</p>
+      </div>
+
+      <div class="projects-toolbar">
+        <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects (20)</button>
+          <button type="button" class="filter-btn" data-filter="web">Web Platforms (10)</button>
+          <button type="button" class="filter-btn" data-filter="apps">Mobile Apps (5)</button>
+          <button type="button" class="filter-btn" data-filter="games">Mobile Games (5)</button>
+        </div>
+        <a href="https://play.google.com/store/apps/developer?id=Tavora+Technology" target="_blank" rel="noopener"
+          class="btn-play-developer">
+          <i class="fab fa-google-play"></i> Tavora Technology on Play Store <i class="fas fa-external-link-alt"></i>
+        </a>
       </div>
 
       <div class="projects-grid">
-        <div class="project-card">
+        <!-- Web Project 1: Studyo -->
+        <div class="project-card" data-category="web">
           <div class="project-header">
             <div>
               <h3 class="project-title">Studyo Education Portal</h3>
-              <div class="project-company"><i class="fas fa-building"></i> Oscorb De</div>
+              <div class="project-company"><i class="fas fa-globe"></i> studyo.se</div>
             </div>
-            <span class="project-date">Jan 2024 - Nov 2024</span>
+            <span class="project-badge">EdTech LMS</span>
           </div>
 
           <div class="project-body">
             <p class="project-desc">
-              A comprehensive educational platform designed to streamline learning management, course delivery, and
-              student engagement with modern UI and secure Laravel backend architecture.
+              A comprehensive LMS platform designed to streamline team training management, course delivery, and
+              learning tracking with modern UI and secure Laravel backend architecture.
             </p>
             <div class="project-tags">
               <span class="tag">PHP</span>
@@ -405,6 +420,721 @@
               Visit Live Platform <i class="fas fa-external-link-alt"></i>
             </a>
           </div>
+        </div>
+
+        <!-- Web Project 2: Code Beams -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Code Beams</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> codebeams.com</div>
+            </div>
+            <span class="project-badge">AI &amp; Automation</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Agency and business systems platform showcasing AI-assisted workflows, custom ERP solutions, and
+              automated third-party integrations built to replace manual operations.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Web Systems</span>
+              <span class="tag">ERP</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Integrations</span>
+            </div>
+            <a href="https://codebeams.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 3: iBuildGreen -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">iBuildGreen</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> ibuildgreen.se</div>
+            </div>
+            <span class="project-badge">Web Platform</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Swedish commercial platform for gyms, sports facilities, and architects showcasing performance gym
+              flooring, artificial turf, and sustainable training environments.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Responsive UI</span>
+              <span class="tag">B2B</span>
+            </div>
+            <a href="https://ibuildgreen.se/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 4: GFood Order -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">GFood Online Ordering</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> gfoodorder.com</div>
+            </div>
+            <span class="project-badge">Marketplace</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Commission-free online food ordering and delivery marketplace enabling customers to browse local
+              restaurants, place takeaway or delivery orders, pay securely, and track orders live.
+            </p>
+            <div class="project-tags">
+              <span class="tag">FoodTech</span>
+              <span class="tag">Online Ordering</span>
+              <span class="tag">Payments</span>
+              <span class="tag">Full Stack</span>
+            </div>
+            <a href="http://gfoodorder.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 5: G-Tech Nexa Limited -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">G-Tech Nexa Limited</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> gtechnexa.com</div>
+            </div>
+            <span class="project-badge">SaaS / Corporate</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Corporate digital solutions website for an Ireland-based software provider highlighting commission-free
+              restaurant ordering systems and industry-specific web platforms.
+            </p>
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">WooCommerce</span>
+              <span class="tag">Digital Solutions</span>
+            </div>
+            <a href="https://gtechnexa.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 6: Zee Soft Tech -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Zee Soft Tech</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> zeesofttech.com</div>
+            </div>
+            <span class="project-badge">Software Agency</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              IT services and software engineering company website presenting custom web applications, mobile app
+              development, and enterprise software consulting services.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Mobile Apps</span>
+              <span class="tag">Enterprise IT</span>
+            </div>
+            <a href="https://zeesofttech.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 7: Norén El (Electric) -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Norén El — Electrical Services</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> electric.codebeams.com</div>
+            </div>
+            <span class="project-badge">Service Portal</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Swedish electrical services website for Norén El featuring interactive service-request intake for
+              installations, EV chargers, troubleshooting, and emergency fault calls.
+            </p>
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Service Booking</span>
+            </div>
+            <a href="https://electric.codebeams.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 8: Nicopia Bygg -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Nicopia Bygg</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> nicopia.codebeams.com</div>
+            </div>
+            <span class="project-badge">Construction</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Commercial and residential construction showcase for Nicopia Bygg in Nyköping, Sweden, featuring
+              structured project galleries, villa builds, and client contact workflows.
+            </p>
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Project Gallery</span>
+            </div>
+            <a href="https://nicopia.codebeams.com/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 9: APC Performance -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">APC Performance</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> apcperformance.se</div>
+            </div>
+            <span class="project-badge">Sports &amp; Health</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Web platform for APC Indoor in Enköping, Sweden, presenting multi-sport indoor training facilities for
+              football, athletics, strength conditioning, rehab, and youth programs.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Web App</span>
+              <span class="tag">Sports Facility</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+            <a href="https://apcperformance.se/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Web Project 10: Kurscenter Sverige -->
+        <div class="project-card" data-category="web">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Kurscenter Sverige</h3>
+              <div class="project-company"><i class="fas fa-globe"></i> kurscenter.se</div>
+            </div>
+            <span class="project-badge">EdTech &amp; Courses</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Swedish digital training and certification portal offering scheduled safety compliance and industry
+              courses for construction and installation professionals.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Course Portal</span>
+              <span class="tag">EdTech</span>
+              <span class="tag">Booking System</span>
+            </div>
+            <a href="https://kurscenter.se/" target="_blank" rel="noopener" class="btn-project-link">
+              Visit Live Platform <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- App 1: Screen Recorder: Video Editor -->
+        <div class="project-card" data-category="apps">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/screen_recorder.png" alt="Screen Recorder: Video Editor icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Screen Recorder: Video Editor</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge">Tools</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              All-in-one Android app to capture HD screen recordings with microphone audio and edit videos cleanly with
+              built-in trimming and media tools.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Video Editor</span>
+              <span class="tag">HD Recording</span>
+              <span class="tag">Media Tools</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.screenrecorder.screen_recorder" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- App 2: Photo Meta Remover -->
+        <div class="project-card" data-category="apps">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/photo_meta_remover.png" alt="Photo Meta Remover icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Photo Meta Remover</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge">Tools</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Privacy-focused Android utility that strips hidden EXIF metadata and GPS location coordinates from photos
+              offline so images can be verified and shared safely.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Privacy</span>
+              <span class="tag">EXIF Stripper</span>
+              <span class="tag">Offline Utility</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tavoratechnology.photo_meta_remover"
+              target="_blank" rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- App 3: Password Generator: Key Guard -->
+        <div class="project-card" data-category="apps">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/key_guard.jpg" alt="Password Generator: Key Guard icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Password Generator: Key Guard</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge">Tools</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Secure password generator and encrypted credential vault built to create strong, unique passwords and
+              safely manage sensitive notes and logins.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Security</span>
+              <span class="tag">Encrypted Vault</span>
+              <span class="tag">Utility</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tandt.securepasswordgenerator" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- App 4: Zikar & Tasbih: Daily Azkar -->
+        <div class="project-card" data-category="apps">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/zikar_tasbih.png" alt="Zikar & Tasbih: Daily Azkar icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Zikar &amp; Tasbih: Daily Azkar</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge">Lifestyle</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Thoughtfully designed Islamic companion combining a digital Tasbih counter, morning &amp; evening Azkar,
+              authentic Dhikr collections, and smart daily reminders.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Lifestyle</span>
+              <span class="tag">Reminders</span>
+              <span class="tag">Offline App</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tandt.dailyazkartasbihreminder" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- App 5: Cook & Taste: Easy Recipes -->
+        <div class="project-card" data-category="apps">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/cook_taste.png" alt="Cook & Taste: Easy Recipes icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Cook &amp; Taste: Easy Recipes</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge">Food &amp; Drink</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Everyday recipe discovery app featuring curated meal ideas, diverse flavors, and easy-to-follow
+              step-by-step cooking instructions for home cooks.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Food &amp; Drink</span>
+              <span class="tag">Recipes UI</span>
+              <span class="tag">Mobile App</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tahir12315.foodrecipies" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Game 1: Arrow Puzzle: Escape Game -->
+        <div class="project-card" data-category="games">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/arrow_puzzle.png" alt="Arrow Puzzle: Escape Game icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Arrow Puzzle: Escape Game</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge badge-game">Puzzle Game</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Challenging directional path puzzle game featuring 1,000 brain-teasing levels where players clear blocked
+              paths and sequence arrow moves to escape the board.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android Game</span>
+              <span class="tag">Logic Puzzle</span>
+              <span class="tag">1,000 Levels</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tavoratechnologies.arrowpuzzle" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Game 2: Merge Game: Number Puzzle 2048 -->
+        <div class="project-card" data-category="games">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/number_block.png" alt="Merge Game: Number Puzzle 2048 icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Merge Game: Number Puzzle 2048</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge badge-game">Puzzle Game</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Modern block-dropping and number-merging puzzle combining classic 2048 strategy mechanics with smooth
+              drop-and-shoot gameplay.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android Game</span>
+              <span class="tag">2048 Merge</span>
+              <span class="tag">Brain Training</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tavoratechnology.number_block" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Game 3: Color Sort Puzzle -->
+        <div class="project-card" data-category="games">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/color_sort.jpg" alt="Color Sort Puzzle icon" class="project-app-icon" loading="lazy">
+              <div>
+                <h3 class="project-title">Color Sort Puzzle</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge badge-game">Puzzle Game</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Relaxing water-sort logic puzzle where players organize vibrant colored liquids into matching tubes across
+              progressively challenging brain-teasing stages.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android Game</span>
+              <span class="tag">Color Sort</span>
+              <span class="tag">Casual Logic</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tavoratechnology.color_sort_puzzle"
+              target="_blank" rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Game 4: Bubble Blast -->
+        <div class="project-card" data-category="games">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/bubble_blast.png" alt="Bubble Blast icon" class="project-app-icon" loading="lazy">
+              <div>
+                <h3 class="project-title">Bubble Blast</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge badge-game">Arcade Puzzle</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              Fast-paced bubble-popping arcade puzzle adventure with colorful matching combos, chain reactions, and
+              engaging level progression.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android Game</span>
+              <span class="tag">Arcade</span>
+              <span class="tag">Bubble Shooter</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tandt.bubbleblast" target="_blank" rel="noopener"
+              class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Game 5: Master Puzzle Games -->
+        <div class="project-card" data-category="games">
+          <div class="project-header project-header-app">
+            <div class="project-app-meta">
+              <img src="assets/apps/master_puzzle.jpg" alt="Master Puzzle Games icon" class="project-app-icon"
+                loading="lazy">
+              <div>
+                <h3 class="project-title">Master Puzzle Games</h3>
+                <div class="project-company"><i class="fab fa-google-play"></i> Tavora Technology</div>
+              </div>
+            </div>
+            <span class="project-badge badge-game">Puzzle Collection</span>
+          </div>
+
+          <div class="project-body">
+            <p class="project-desc">
+              All-in-one collection of offline brain-training games, logic puzzles, and strategy mini-games built for
+              players of all ages.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android Game</span>
+              <span class="tag">Multi-Puzzle</span>
+              <span class="tag">Offline Play</span>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.tahir12315.masterpuzzlegames" target="_blank"
+              rel="noopener" class="btn-project-link">
+              <i class="fab fa-google-play"></i> View on Google Play <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Reviews Section (Fiverr) -->
+  <section id="reviews">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag"><i class="fas fa-star"></i> Client Testimonials</span>
+        <h2 class="section-title">Fiverr Client Reviews</h2>
+        <p class="section-subtitle">Verified feedback from international clients across web development, Shopify,
+          and full-stack projects.</p>
+      </div>
+
+      <div class="fiverr-summary-bar">
+        <div class="fiverr-stats-group">
+          <div class="fiverr-badge-pill">
+            <span class="fiverr-dot"></span>
+            Fiverr Level 1 Seller
+          </div>
+          <div class="fiverr-metric">
+            <i class="fas fa-star" style="color: #fbbf24;"></i>
+            <strong>4.7</strong> <span>(71 Reviews)</span>
+          </div>
+          <div class="fiverr-metric">
+            <i class="fas fa-bolt" style="color: var(--accent-cyan);"></i>
+            <strong>1 Hour</strong> <span>Avg. Response</span>
+          </div>
+        </div>
+        <a href="https://www.fiverr.com/tahirfarman123?public_mode=true" target="_blank" rel="noopener"
+          class="btn-fiverr-profile">
+          View Fiverr Profile <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <div class="reviews-carousel" id="reviewsCarousel" aria-roledescription="carousel"
+        aria-label="Fiverr Client Reviews">
+        <div class="reviews-viewport">
+          <div class="reviews-track" id="reviewsTrack">
+            <!-- Review 1 -->
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+                <span class="review-duration"><i class="far fa-clock"></i> 3 days</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;Amazing experience! Outstanding service! The developer completed my Shopify website exactly as I
+                wanted. Very professional, patient, and quick to respond. Communication was great, delivery was fast,
+                and quality was top-notch. 10/10. I&rsquo;ll definitely work with him again.&rdquo;
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">K</div>
+                <div class="review-author-info">
+                  <div class="review-username">khansah</div>
+                  <div class="review-meta">Pakistan &bull; Nov 2025</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 2 -->
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+                <span class="review-duration"><i class="far fa-clock"></i> 1 day</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;Excellent Service! Delivered exactly as requested on time and with great attention to details.
+                Highly Recommended!&rdquo;
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">D</div>
+                <div class="review-author-info">
+                  <div class="review-username">dexinerking</div>
+                  <div class="review-meta">Pakistan &bull; Feb 2025</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 3 -->
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+                <span class="review-repeat"><i class="fas fa-redo-alt"></i> Repeat Client</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;Great to work with! His delivery time is exceptional!&rdquo;
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">A</div>
+                <div class="review-author-info">
+                  <div class="review-username">asaratsehai105</div>
+                  <div class="review-meta">United States &bull; Feb 2025 &bull; 1 day</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 4 -->
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+                <span class="review-duration"><i class="far fa-clock"></i> 3 weeks</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;Copied my mock, great outcome. Super happy!&rdquo;
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">K</div>
+                <div class="review-author-info">
+                  <div class="review-username">kiandratrickett</div>
+                  <div class="review-meta">Australia &bull; Dec 2024</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 5 -->
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+                <span class="review-repeat"><i class="fas fa-redo-alt"></i> Repeat Client</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;I am more than pleased to work with Tahir. This is the 2nd time he has gotten me out of a jam. I
+                will continue to work with him ALWAYS! He is very Knowledgeable and Skilled about his subject! Very
+                pleasant to work with. I feel I have a team member!&rdquo;
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">A</div>
+                <div class="review-author-info">
+                  <div class="review-username">asaratsehai105</div>
+                  <div class="review-meta">United States &bull; Dec 2024 &bull; 1 day</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="reviewPrev" aria-label="Previous reviews">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="carousel-dots" id="reviewDots" role="tablist" aria-label="Review slide pagination"></div>
+          <button type="button" class="carousel-btn" id="reviewNext" aria-label="Next reviews">
+            <i class="fas fa-chevron-right"></i>
+          </button>
         </div>
       </div>
     </div>
@@ -601,6 +1331,12 @@
     <i class="fas fa-check-circle" style="font-size: 1.3rem;"></i>
     <span>Message sent successfully! Tahir will get back to you soon.</span>
   </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923089086074" target="_blank" rel="noopener" class="whatsapp-float"
+    aria-label="Chat on WhatsApp (+92 308 9086074)" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
   <script src="script.js"></script>
 </body>
